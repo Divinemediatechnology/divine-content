@@ -50,3 +50,4 @@
 | 2026-11-30 | 19:00 | Make your phone number one tap away | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-01 | 19:00 | Judge marketing by enquiries, not by how busy it feels | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-02 | 19:00 | Tell readers the one next step (call to action) | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-03 | 19:00 | Don't judge your business by a competitor's feed | NOT SCHEDULED (Buffer post tools unavailable) |
