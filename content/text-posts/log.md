@@ -52,3 +52,4 @@
 | 2026-12-02 | 19:00 | Tell readers the one next step (call to action) | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-03 | 19:00 | Don't judge your business by a competitor's feed | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-04 | 19:00 | Plan next quarter's marketing in December, not January | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-05 | 19:00 | Your customers' repeat questions are your best content | NOT SCHEDULED (Buffer post tools unavailable) |
