@@ -79,3 +79,7 @@ Every night, after the video steps above, also schedule one **text-only** post f
 
 **Language rule (set by the owner, 2026-10-12):** every caption and text post is written in plain
 English. No Hindi or Hinglish.
+
+## Alerts stopped (owner, 2026-12-05)
+The owner told the agent to stop sending the nightly notifications (Telegram via n8n 'Master Alert'
+and PushNotification). Do not send them. Only the failure email in step 4 of the task prompt, if it applies, is unchanged.
