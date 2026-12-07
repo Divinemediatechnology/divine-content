@@ -55,3 +55,4 @@
 | 2026-12-05 | 19:00 | Your customers' repeat questions are your best content | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-06 | 19:00 | Fix the leak before adding another tool | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-07 | 19:00 | Speak to one customer, not everyone | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-08 | 19:00 | Keep the marketing plan to one page | NOT SCHEDULED (Buffer post tools unavailable) |
