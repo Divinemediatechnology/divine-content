@@ -56,3 +56,4 @@
 | 2026-12-06 | 19:00 | Fix the leak before adding another tool | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-07 | 19:00 | Speak to one customer, not everyone | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-08 | 19:00 | Keep the marketing plan to one page | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-09 | 19:00 | Not every enquiry is a good enquiry (say no to the wrong fit) | NOT SCHEDULED (Buffer post tools unavailable) |
