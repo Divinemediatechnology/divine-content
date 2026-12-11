@@ -59,3 +59,4 @@
 | 2026-12-09 | 19:00 | Not every enquiry is a good enquiry (say no to the wrong fit) | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-10 | 19:00 | Say what you sell in one sentence on your homepage | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-11 | 19:00 | Check your website on your own phone | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-12 | 19:00 | Test your contact form yourself every month | NOT SCHEDULED (Buffer post tools unavailable) |
