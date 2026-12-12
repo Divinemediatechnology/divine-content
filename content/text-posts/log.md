@@ -60,4 +60,4 @@
 | 2026-12-10 | 19:00 | Say what you sell in one sentence on your homepage | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-11 | 19:00 | Check your website on your own phone | NOT SCHEDULED (Buffer post tools unavailable) |
 | 2026-12-12 | 19:00 | Test your contact form yourself every month | NOT SCHEDULED (Buffer post tools unavailable) |
-| 2026-12-13 | 19:00 | Scope creep: how to say no politely | NOT SCHEDULED (Buffer post tools unavailable) |
+| 2026-12-13 | 19:00 | Write in your customer's words, not jargon | NOT SCHEDULED (Buffer post tools unavailable) |
